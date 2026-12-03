@@ -1,0 +1,5 @@
+# Folder upload: file PHP tidak boleh dieksekusi
+<FilesMatch "\.(php|phtml|php3|php4|php5|phps)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
